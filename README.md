@@ -144,6 +144,7 @@ Every entry in this list of best enterprise fine-tuning services was assessed ag
 ### Honorable Mentions
 
 - **[Snowflake Cortex Fine-Tuning](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-finetuning)** — Snowflake Cortex lets you fine-tune supported LLMs with SQL or Python on data that stays inside Snowflake's governance boundary.
+- **[Adaption AutoScientist](https://docs.adaptionlabs.ai/autoscientist/overview/)** — Adaption AutoScientist is a managed service that automates the research loop behind model training and alignment: it optimizes the data and training recipe, trains a model with SFT or DPO (LoRA or full fine-tuning), evaluates it, and repeats until it reaches the target or its iteration limit.
 
 ## How to Choose the Best Enterprise Fine-Tuning Services
 
